@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: zm-server
+    env: node
+    plan: starter
+    branch: main
+    buildCommand: "cd server && npm install"
+    startCommand: "cd server && npm start"
+    envVars:
+      - key: TELEGRAM_BOT_TOKEN
+        value: ""
+      - key: TELEGRAM_CHAT_ID
+        value: ""
